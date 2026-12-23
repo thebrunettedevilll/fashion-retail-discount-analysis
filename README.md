@@ -72,10 +72,3 @@ A separate check tracked 1,348 product-year pairs across December 13–19, Decem
 - **Power BI** presents four views covering executive performance, discount economics, campaign windows and pricing. In the week after a promotion, units fell below baseline in seven cases and gross profit in six.
 
 These comparisons describe synthetic transactions. Seasonality, assortment and campaign timing limit causal interpretation. A future test could randomly assign eligible products to different discount levels and track gross profit through the following week.
-
-## Reproduce the analysis
-
-1. Follow the [data guide](data/README.md) and [SQL instructions](sql/README.md) to create the PostgreSQL views.
-2. In a Python 3.11 virtual environment, run `python -m pip install -r requirements.txt` from the repository root.
-3. Start Jupyter with `python -m notebook` and run the [analysis notebook](notebooks/06_exploratory_data_analysis.ipynb) in order. Enter the database password only at the local prompt.
-4. To regenerate Power BI inputs, enable `WRITE_CSV` in the first code cell. See the [data guide](data/README.md) for the export names and keys.
