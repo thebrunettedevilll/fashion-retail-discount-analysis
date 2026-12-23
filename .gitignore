@@ -1,0 +1,30 @@
+# Local settings and credentials
+.env
+.env.*
+.pgpass
+pgpass.conf
+*.pem
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data, local exports and database backups
+/data/*
+!/data/README.md
+*.csv
+*.parquet
+*.xlsx
+*.dump
+*.backup
+*.zip
+exports/
+
+# Review imported data and connection details before publication
+*.[pP][bB][iI][xX]
+*.pbit

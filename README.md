@@ -8,6 +8,26 @@ The analysis covers five US stores in a synthetic dataset from January 2023 thro
 
 [SQL analysis](sql/) · [Python notebook](notebooks/06_exploratory_data_analysis.ipynb) · [Data and setup](data/README.md)
 
+## Power BI dashboard
+
+Select a page to see the full-resolution image.
+
+### Executive Overview
+
+[![Executive Overview](visualizations/01_executive_overview.png)](visualizations/01_executive_overview.png)
+
+### Discount Performance
+
+[![Discount Performance](visualizations/02_discount_performance.png)](visualizations/02_discount_performance.png)
+
+### Promotional Effectiveness
+
+[![Promotional Effectiveness](visualizations/03_promotional_effectiveness.png)](visualizations/03_promotional_effectiveness.png)
+
+### Pricing & Strategic Insights
+
+[![Pricing & Strategic Insights](visualizations/04_pricing_strategic_insights.png)](visualizations/04_pricing_strategic_insights.png)
+
 ## Which campaigns merit another test?
 
 The table compares two occurrences of each campaign, one in 2023 and one in 2024. The last column sums the gross profit difference during the promotion and the following seven days. The benchmark for each day is the average daily gross profit in the week before that campaign.
