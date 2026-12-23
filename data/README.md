@@ -13,7 +13,7 @@ Create the tables with [00_schema.sql](../sql/00_schema.sql) in a fresh database
 | Discounts | discounts | Fractional rates, inclusive dates and null scope fields |
 | Transactions | transactions_source | 6,416,827 global lines in the reference snapshot |
 
-Follow the [SQL run order](../sql/README.md). The reference analysis uses 1,598,463 US sales lines and 89,301 returns. Preserve repeated refund lines unless a separate identifier proves duplication.
+The reference analysis uses 1,598,463 US sales lines and 89,301 returns. Preserve repeated refund lines unless a separate identifier proves duplication.
 
 ## Power BI inputs
 
